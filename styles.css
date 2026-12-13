@@ -617,3 +617,247 @@ html body .hero .portrait-photo::after {
   }
 
 }
+/* =========================
+   VISOR DE IMÁGENES
+   LIGHTBOX
+========================= */
+
+/* Cursor de ampliación */
+
+.obra-contenido img,
+#lm-catalogo figure img,
+.gallery-item img {
+  cursor: zoom-in;
+  transition: filter .3s ease;
+}
+
+.obra-contenido img:hover,
+#lm-catalogo figure img:hover,
+.gallery-item img:hover {
+  filter: brightness(1.08);
+}
+
+
+/* Ventana principal */
+
+#lightbox {
+  position: fixed;
+  inset: 0;
+
+  width: 100%;
+  height: 100%;
+  height: 100dvh;
+
+  max-width: none;
+  max-height: none;
+
+  margin: 0;
+  padding: 0;
+
+  border: none;
+  background: transparent;
+
+  overflow: hidden;
+  color: var(--paper);
+}
+
+
+/* Fondo oscuro */
+
+#lightbox::backdrop {
+  background: rgba(10, 9, 8, .94);
+
+  backdrop-filter: blur(6px);
+}
+
+
+/* Animación de apertura */
+
+#lightbox[open] {
+  animation: lightbox-aparecer .3s ease;
+}
+
+@keyframes lightbox-aparecer {
+
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+
+}
+
+
+/* =========================
+   CONTENEDOR DE IMAGEN
+========================= */
+
+.lightbox-content {
+  position: absolute;
+  inset: 0;
+
+  display: flex;
+
+  overflow: auto;
+
+  padding: 5.5rem 1rem 2rem;
+
+  overscroll-behavior: contain;
+}
+
+
+/* Imagen ampliada */
+
+#lightbox-img {
+  display: block;
+
+  margin: auto;
+
+  width: auto;
+  height: auto;
+
+  max-width: 100%;
+  max-height: 100%;
+
+  flex-shrink: 0;
+
+  object-fit: contain;
+
+  box-shadow: 0 15px 50px rgba(0, 0, 0, .6);
+
+  cursor: zoom-in;
+}
+
+
+/* Imagen con zoom */
+
+#lightbox-img.ampliada {
+  max-width: none;
+  max-height: none;
+
+  cursor: zoom-out;
+}
+
+
+/* =========================
+   CONTROLES DEL VISOR
+========================= */
+
+.lightbox-controls {
+  position: absolute;
+
+  top: 1rem;
+  right: 1.5rem;
+
+  z-index: 10;
+
+  display: flex;
+  align-items: center;
+  gap: .6rem;
+}
+
+.lightbox-controls button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  min-width: 46px;
+  height: 46px;
+
+  padding: 0 .8rem;
+
+  background: rgba(23, 20, 18, .92);
+
+  border: 1px solid rgba(215, 165, 50, .6);
+  border-radius: 50px;
+
+  color: var(--gold);
+
+  font-family: "DM Sans", sans-serif;
+  font-size: 1.5rem;
+
+  cursor: pointer;
+
+  transition:
+    background .25s ease,
+    color .25s ease;
+}
+
+
+/* Efecto dorado */
+
+.lightbox-controls button:hover {
+  background: var(--gold);
+  color: var(--ink);
+}
+
+.lightbox-controls button:focus-visible {
+  outline: 2px solid var(--paper);
+  outline-offset: 3px;
+}
+
+
+/* Indicador de porcentaje */
+
+#zoom-reset {
+  font-size: .9rem;
+  min-width: 75px;
+}
+
+
+/* Botón de cierre */
+
+#lightbox-close {
+  margin-left: .5rem;
+  font-size: 2rem;
+}
+
+
+/* Bloquear desplazamiento del fondo */
+
+html.lightbox-abierto,
+html.lightbox-abierto body {
+  overflow: hidden;
+}
+
+
+/* =========================
+   ADAPTACIÓN PARA MÓVILES
+========================= */
+
+@media (max-width: 700px) {
+
+  .lightbox-controls {
+    top: .8rem;
+    right: .8rem;
+
+    gap: .4rem;
+  }
+
+  .lightbox-controls button {
+    min-width: 42px;
+    height: 42px;
+  }
+
+  .lightbox-content {
+    padding: 4.5rem .5rem 1rem;
+  }
+
+  #zoom-reset {
+    min-width: 65px;
+  }
+
+}
+
+
+/* Accesibilidad */
+
+@media (prefers-reduced-motion: reduce) {
+
+  #lightbox[open] {
+    animation: none;
+  }
+
+}
