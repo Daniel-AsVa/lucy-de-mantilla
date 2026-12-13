@@ -116,129 +116,205 @@
       </div>
     </section>
 
+    <!-- =========================
+     02 / OBRA SELECCIONADA
+========================= -->
+
     <section class="works section" id="obra">
+
       <div class="works-heading">
         <p class="section-number">02 / Obra seleccionada</p>
         <h2>Partituras que atraviesan tiempos y paisajes.</h2>
       </div>
-      <div class="work-list">
-        <article>
-          <span class="year">Marinera</span>
-          <div><h3>La Huanchaquera</h3><p>Marinera norteña · Obra destacada</p></div>
-          <span class="arrow" aria-hidden="true">↗</span>
-        </article>
-        <article>
-          <span class="year">Marinera</span>
-          <div><h3>Corazón remendado</h3><p>Marinera norteña · Obra destacada</p></div>
-          <span class="arrow" aria-hidden="true">↗</span>
-        </article>
-        
-        <article>
-          <span class="year">Marinera</span>
-          <div>
-            <h3>Hermosa Gloriabambina</h3>
-            <p>Letra y música de Lucy de Mantilla</p>
-            <p>
-              <a class="text-link"
-                href="imagenes/obras/marineras/hermosa-gloriabambina-letra.jpg">
-                Leer la letra
-              </a>
-            </p>
-            <p>
-              <a class="text-link"
-                href="imagenes/obras/marineras/hermosa-gloriabambina-relato.jpg">
-                Ver el relato y la fotografía
-              </a>
-            </p>
+
+      <div class="work-list" id="marineras">
+
+        <!-- =========================
+            LA HUANCHAQUERA
+        ========================= -->
+
+        <article class="marinera">
+
+          <h3>
+            <button
+              type="button"
+              class="obra-toggle"
+              aria-expanded="false"
+              aria-controls="obra-1">
+
+              <span class="year">Marinera</span>
+
+              <span>
+                La Huanchaquera
+                <span class="obra-sub">
+                  Marinera norteña · Obra destacada
+                </span>
+              </span>
+
+              <span class="arrow" aria-hidden="true">+</span>
+
+            </button>
+          </h3>
+
+          <div class="obra-panel" id="obra-1" inert>
+
+            <div class="obra-interior">
+
+              <div class="obra-contenido">
+
+                <p>
+                  La letra y el relato aún no están disponibles.
+                </p>
+
+              </div>
+
+            </div>
+
           </div>
+
         </article>
 
-        <article>
+
+        <!-- =========================
+            CORAZÓN REMENDADO
+        ========================= -->
+
+        <article class="marinera">
+
+          <h3>
+            <button
+              type="button"
+              class="obra-toggle"
+              aria-expanded="false"
+              aria-controls="obra-2">
+
+              <span class="year">Marinera</span>
+
+              <span>
+                Corazón remendado
+                <span class="obra-sub">
+                  Marinera norteña · Obra destacada
+                </span>
+              </span>
+
+              <span class="arrow" aria-hidden="true">+</span>
+
+            </button>
+          </h3>
+
+          <div class="obra-panel" id="obra-2" inert>
+
+            <div class="obra-interior">
+
+              <div class="obra-contenido">
+
+                <p>
+                  La letra y el relato aún no están disponibles.
+                </p>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </article>
+
+
+        <!-- =========================
+            HERMOSA GLORIABAMBINA
+        ========================= -->
+
+        <article class="marinera">
+
+          <h3>
+            <button
+              type="button"
+              class="obra-toggle"
+              aria-expanded="false"
+              aria-controls="obra-3">
+
+              <span class="year">Marinera</span>
+
+              <span>
+                Hermosa Gloriabambina
+                <span class="obra-sub">
+                  Letra y música de Lucy de Mantilla
+                </span>
+              </span>
+
+              <span class="arrow" aria-hidden="true">+</span>
+
+            </button>
+          </h3>
+
+          <div class="obra-panel" id="obra-3" inert>
+
+            <div class="obra-interior">
+
+              <div class="obra-contenido">
+
+                <!-- LETRA DE LA MARINERA -->
+
+                <figure>
+
+                  <figcaption>
+                    Letra
+                  </figcaption>
+
+                  <img
+                    src="imagenes/obras/marineras/hermosa-gloriabambina-letra.jpg"
+                    alt="Letra de Hermosa Gloriabambina, de Lucy de Mantilla"
+                    loading="lazy"
+                  >
+
+                </figure>
+
+
+                <!-- RELATO Y FOTOGRAFÍA -->
+
+                <figure>
+
+                  <figcaption>
+                    Relato y fotografía
+                  </figcaption>
+
+                  <img
+                    src="imagenes/obras/marineras/hermosa-gloriabambina-relato.jpg"
+                    alt="Relato y fotografía de Hermosa Gloriabambina"
+                    loading="lazy"
+                  >
+
+                </figure>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </article>
+
+
+        <!-- =========================
+            CATÁLOGO
+        ========================= -->
+
+        <article class="catalogo">
+
           <span class="year">Catálogo</span>
-          <div><h3>Más de sesenta marineras</h3><p>Catálogo completo por documentar</p></div>
-          <span class="arrow" aria-hidden="true">↗</span>
-        </article>
-      </div>
-      <div class="obras-categorias">
 
-        <!-- SUBMENÚ -->
-        <nav class="obras-submenu">
-          <a href="#marineras">Marineras</a>
-          <a href="#otras-obras">Otras obras</a>
-        </nav>
-
-        <!-- MARINERAS -->
-        <div class="obras-categoria" id="marineras">
-          <h3>Marineras</h3>
-
-          <div class="lista-obras">
-            <!-- OBRA 1 -->
-            <details class="obra-acordeon">
-              <summary>
-                <span class="obra-titulo">
-                  Nombre de la primera marinera
-                </span>
-                <span class="obra-anio">
-                  1984
-                </span>
-              </summary>
-              <div class="obra-contenido">
-                <p>
-                  Aquí podemos colocar información sobre la obra:
-                  fecha de composición, historia, dedicatoria,
-                  estreno, instrumentación, etc.
-                </p>
-                <img
-                  src="images/obras/marineras/obra-01.jpg"
-                  alt="Escaneo de Nombre de la primera marinera"
-                >
-              </div>
-            </details>
-            <!-- OBRA 2 -->
-            <details class="obra-acordeon">
-              <summary>
-                <span class="obra-titulo">
-                  Nombre de la segunda marinera
-                </span>
-                <span class="obra-anio">
-                  1987
-                </span>
-              </summary>
-              <div class="obra-contenido">
-                <p>
-                  Información correspondiente a esta composición.
-                </p>
-                <img
-                  src="images/obras/marineras/obra-02.jpg"
-                  alt="Escaneo de Nombre de la segunda marinera"
-                >
-              </div>
-            </details>
-            <!-- OBRA 3 -->
-            <details class="obra-acordeon">
-              <summary>
-                <span class="obra-titulo">
-                  Nombre de la tercera marinera
-                </span>
-                <span class="obra-anio">
-                  1991
-                </span>
-              </summary>
-              <div class="obra-contenido">
-                <p>
-                  Información sobre la tercera composición.
-                </p>
-                <img
-                  src="images/obras/marineras/obra-03.jpg"
-                  alt="Escaneo de Nombre de la tercera marinera"
-                >
-              </div>
-            </details>
+          <div>
+            <h3>Más de sesenta marineras</h3>
+            <p>Catálogo completo por documentar</p>
           </div>
-        </div>
-      </div>
-    </section>
 
+        </article>
+
+      </div>
+
+    </section>
+    
     <section class="gallery section" id="galeria">
       <div class="gallery-heading">
         <p class="section-number">03 / Galería</p>
